@@ -4,6 +4,8 @@
 증을 위한 로그인 폼(username, password)을 출력한다 
 
 `	<security:intercept-url pattern="/" access="isAuthenticated()" />`
+
+
 security 를 통해서 / 경로를 login 을 통해서 접속 
 
 
