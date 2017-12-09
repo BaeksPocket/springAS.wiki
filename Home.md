@@ -1,5 +1,7 @@
 # Spring 과제
 
+## 로그인 
+
 * ) 웹페이지 접속시 인증 유무를 체크한다. 인증된 경우, 아래 3)번 작업을 수행하고 미인증시 인
 증을 위한 로그인 폼(username, password)을 출력한다 
 
@@ -8,7 +10,7 @@
 
 security 를 통해서 / 경로를 login 을 통해서 접속한다.
 
-*  ① 학기별 이수 학점 조회   
+##  ① 학기별 이수 학점 조회   
 
 `String sqlStatment = "select year,semester,sum(grades) from grade where year<2018 group by year,semester";`
 
@@ -57,16 +59,16 @@ Dao 에서 전달 받은 변수를 통해 해당 년도의 교과목 리스트�
 
 
 
-# ③ 수강 신청하기
+## # ③ 수강 신청하기
 
 `String sqlStatment = "insert into grade (year,semester,code,subject,division,grades) values (?,?,?,?,?,?);";`
 
 createoffer.jsp 파일에서 입력받은 값을들 전달해 데이터 베이스에 저장한다. 
 
 
- 
 
-# ④ 수강 신청 조회 메뉴가 나온다
+
+## # ④ 수강 신청 조회 메뉴가 나온다
 `String sqlStatment = "select * from grade where year=2018";`
 2018 년도에 있는 과목들을 받아와서 모두 출력해준다.
 
